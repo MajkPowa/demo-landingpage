@@ -1,0 +1,341 @@
+{
+  "fps": 60,
+  "profiles": {
+    "portrait": {
+      "width": 540,
+      "height": 960,
+      "scenes": [
+        {
+          "od": 2.9,
+          "do": 10.5,
+          "soubor": "plynule/portrait/s0087-0315-e1674e56891c45d9.mp4",
+          "bajty": 742909,
+          "pocet": 229,
+          "sha256": "e1674e56891c45d92274fab1814ca2be613b7101dd6f1b2b2e9fbcf89968ca65",
+          "trvani": 3.816666666666667,
+          "prvniSnimek": 87,
+          "posledniSnimek": 315
+        },
+        {
+          "od": 10.5,
+          "do": 16.7,
+          "soubor": "plynule/portrait/s0315-0501-652f443fa85fd150.mp4",
+          "bajty": 612124,
+          "pocet": 187,
+          "sha256": "652f443fa85fd150719c4ef9e0e03f85052b8c5249c5f3b806473da3b7cbface",
+          "trvani": 3.1166666666666667,
+          "prvniSnimek": 315,
+          "posledniSnimek": 501
+        },
+        {
+          "od": 16.7,
+          "do": 22.5,
+          "soubor": "plynule/portrait/s0501-0675-ab17b9ace036ab70.mp4",
+          "bajty": 572418,
+          "pocet": 175,
+          "sha256": "ab17b9ace036ab70722bc98e7d9f7ad8112b329adc287842233ce4ed0b14cfe7",
+          "trvani": 2.9166666666666665,
+          "prvniSnimek": 501,
+          "posledniSnimek": 675
+        },
+        {
+          "od": 22.5,
+          "do": 30.9,
+          "soubor": "plynule/portrait/s0675-0927-571f0c6257159e45.mp4",
+          "bajty": 816560,
+          "pocet": 253,
+          "sha256": "571f0c6257159e45b603f23c964eb6adbba75ad9e2fab26e4d01b3fee12457e2",
+          "trvani": 4.216666666666667,
+          "prvniSnimek": 675,
+          "posledniSnimek": 927
+        },
+        {
+          "od": 30.9,
+          "do": 38.4,
+          "soubor": "plynule/portrait/s0927-1152-b9ceec8ae9698e08.mp4",
+          "bajty": 727140,
+          "pocet": 226,
+          "sha256": "b9ceec8ae9698e0820ce3e79d7b06950591c295952b76fba4012ffa235faf747",
+          "trvani": 3.7666666666666666,
+          "prvniSnimek": 927,
+          "posledniSnimek": 1152
+        },
+        {
+          "od": 10.5,
+          "do": 2.9,
+          "soubor": "plynule/portrait/s0315-0087-ca1cdc7a24f08067.mp4",
+          "bajty": 743704,
+          "pocet": 229,
+          "sha256": "ca1cdc7a24f08067024d930080bd22dba8055ea8f3990e8cbd8448110de3dc6e",
+          "trvani": 3.816666666666667,
+          "prvniSnimek": 315,
+          "posledniSnimek": 87
+        },
+        {
+          "od": 16.7,
+          "do": 10.5,
+          "soubor": "plynule/portrait/s0501-0315-02221708c70385cf.mp4",
+          "bajty": 611692,
+          "pocet": 187,
+          "sha256": "02221708c70385cfaee021a126564f31f5b800308ff1754973ab34b9ac8eb3e2",
+          "trvani": 3.1166666666666667,
+          "prvniSnimek": 501,
+          "posledniSnimek": 315
+        },
+        {
+          "od": 22.5,
+          "do": 16.7,
+          "soubor": "plynule/portrait/s0675-0501-c84da4961056196e.mp4",
+          "bajty": 574748,
+          "pocet": 175,
+          "sha256": "c84da4961056196ee5e42f3b2302a5bf6cc0c964d8e0fc4889f28035a62c3c2e",
+          "trvani": 2.9166666666666665,
+          "prvniSnimek": 675,
+          "posledniSnimek": 501
+        },
+        {
+          "od": 30.9,
+          "do": 22.5,
+          "soubor": "plynule/portrait/s0927-0675-1801ccc21eab3315.mp4",
+          "bajty": 813190,
+          "pocet": 253,
+          "sha256": "1801ccc21eab3315b63b857576d5cfb4563ac4fbc7d2324d5725893de10f9a46",
+          "trvani": 4.216666666666667,
+          "prvniSnimek": 927,
+          "posledniSnimek": 675
+        },
+        {
+          "od": 38.4,
+          "do": 30.9,
+          "soubor": "plynule/portrait/s1152-0927-941b21997c7f0513.mp4",
+          "bajty": 730064,
+          "pocet": 226,
+          "sha256": "941b21997c7f0513ff719ded7b0c30e1ea97131918732507a0e78273e89d7380",
+          "trvani": 3.7666666666666666,
+          "prvniSnimek": 1152,
+          "posledniSnimek": 927
+        }
+      ],
+      "endpoints": [
+        {
+          "cas": 0,
+          "soubor": "film-sceny/portrait/e0000-2bd0a21ac72d2c26.webp",
+          "bajty": 7346,
+          "sha256": "2bd0a21ac72d2c263cb88c28a024be7dd5f712cbdd29cb9b40c94173f5e6108a",
+          "snimek": 0
+        },
+        {
+          "cas": 2.9,
+          "soubor": "film-sceny/portrait/e0087-e27240735af290ab.webp",
+          "bajty": 119992,
+          "sha256": "e27240735af290abc935bf34fb82f7912fbccd32857650c9adef94635d549a54",
+          "snimek": 87
+        },
+        {
+          "cas": 10.5,
+          "soubor": "film-sceny/portrait/e0315-edd402c854a375e5.webp",
+          "bajty": 159784,
+          "sha256": "edd402c854a375e518c22e0502eb5433fba2d11ba71b191fd037ec5b1b8f6ba8",
+          "snimek": 315
+        },
+        {
+          "cas": 16.7,
+          "soubor": "film-sceny/portrait/e0501-7b6cabc6aef193cb.webp",
+          "bajty": 324446,
+          "sha256": "7b6cabc6aef193cb23bf75d8bb722d445185b4f97abfab556d7fd241d54acf11",
+          "snimek": 501
+        },
+        {
+          "cas": 22.5,
+          "soubor": "film-sceny/portrait/e0675-9bc34c50bdc748b9.webp",
+          "bajty": 249090,
+          "sha256": "9bc34c50bdc748b96215d483afc93619faf9c39350d5b957a772cec1173b72e9",
+          "snimek": 675
+        },
+        {
+          "cas": 30.9,
+          "soubor": "film-sceny/portrait/e0927-c4a0133adb2f6e0b.webp",
+          "bajty": 143364,
+          "sha256": "c4a0133adb2f6e0bc25c253ab4354e365b24d961eac9570759084f5ecc89c90b",
+          "snimek": 927
+        },
+        {
+          "cas": 38.4,
+          "soubor": "film-sceny/portrait/e1152-c4d2cf51dc00d6e1.webp",
+          "bajty": 52746,
+          "sha256": "c4d2cf51dc00d6e195a1efcbeca4cacf12c27e371ccd238f989105de2db70118",
+          "snimek": 1152
+        }
+      ],
+      "bajty": 8001317
+    },
+    "landscape": {
+      "width": 1280,
+      "height": 720,
+      "scenes": [
+        {
+          "od": 2.9,
+          "do": 10.5,
+          "soubor": "plynule/landscape/s0087-0315-e091563928fcb973.mp4",
+          "bajty": 1331266,
+          "pocet": 229,
+          "sha256": "e091563928fcb973fb89a0f87cc8e7321ae84fbeb8fc7ca2ca794b7207f19261",
+          "trvani": 3.816666666666667,
+          "prvniSnimek": 87,
+          "posledniSnimek": 315
+        },
+        {
+          "od": 10.5,
+          "do": 16.7,
+          "soubor": "plynule/landscape/s0315-0501-f672fa2192e4499d.mp4",
+          "bajty": 1094534,
+          "pocet": 187,
+          "sha256": "f672fa2192e4499dec8ed9af60798fa20156dc5d46c1aa26907415ac1c2519d7",
+          "trvani": 3.1166666666666667,
+          "prvniSnimek": 315,
+          "posledniSnimek": 501
+        },
+        {
+          "od": 16.7,
+          "do": 22.5,
+          "soubor": "plynule/landscape/s0501-0675-a7cc35c8620a3bcd.mp4",
+          "bajty": 1026557,
+          "pocet": 175,
+          "sha256": "a7cc35c8620a3bcde30df615d207f00de922aab4eafae1348aa33701ed52d9d5",
+          "trvani": 2.9166666666666665,
+          "prvniSnimek": 501,
+          "posledniSnimek": 675
+        },
+        {
+          "od": 22.5,
+          "do": 30.9,
+          "soubor": "plynule/landscape/s0675-0927-c45f9a09ad2cd9ef.mp4",
+          "bajty": 1455411,
+          "pocet": 253,
+          "sha256": "c45f9a09ad2cd9efb88e4d2fb8466ee60d22bc730356bb5aa0968abebdb39124",
+          "trvani": 4.216666666666667,
+          "prvniSnimek": 675,
+          "posledniSnimek": 927
+        },
+        {
+          "od": 30.9,
+          "do": 38.4,
+          "soubor": "plynule/landscape/s0927-1152-3fce55417b631032.mp4",
+          "bajty": 1280611,
+          "pocet": 226,
+          "sha256": "3fce55417b631032b708c2ed075cece3a42aeedfd197e22c6a21062a70c04d6f",
+          "trvani": 3.7666666666666666,
+          "prvniSnimek": 927,
+          "posledniSnimek": 1152
+        },
+        {
+          "od": 10.5,
+          "do": 2.9,
+          "soubor": "plynule/landscape/s0315-0087-623f94a83bafaf36.mp4",
+          "bajty": 1336597,
+          "pocet": 229,
+          "sha256": "623f94a83bafaf367ed591c47547e0b2f8f80043195e174efa2ec0b7e0790cf7",
+          "trvani": 3.816666666666667,
+          "prvniSnimek": 315,
+          "posledniSnimek": 87
+        },
+        {
+          "od": 16.7,
+          "do": 10.5,
+          "soubor": "plynule/landscape/s0501-0315-da044e688c04b0e7.mp4",
+          "bajty": 1095369,
+          "pocet": 187,
+          "sha256": "da044e688c04b0e705d9632dd3778ce663d44c15b7eab825a718ffe490c16b46",
+          "trvani": 3.1166666666666667,
+          "prvniSnimek": 501,
+          "posledniSnimek": 315
+        },
+        {
+          "od": 22.5,
+          "do": 16.7,
+          "soubor": "plynule/landscape/s0675-0501-222cc717a38e6c8e.mp4",
+          "bajty": 1029327,
+          "pocet": 175,
+          "sha256": "222cc717a38e6c8e39bb04b3ae99b9bfd7fe98081d8cb6bb2c67054a3fa2c858",
+          "trvani": 2.9166666666666665,
+          "prvniSnimek": 675,
+          "posledniSnimek": 501
+        },
+        {
+          "od": 30.9,
+          "do": 22.5,
+          "soubor": "plynule/landscape/s0927-0675-29f68a4166a8a2dc.mp4",
+          "bajty": 1463020,
+          "pocet": 253,
+          "sha256": "29f68a4166a8a2dc5980636e9e7fc44b9ac5d0d99d69afdd1261361f3e2e131b",
+          "trvani": 4.216666666666667,
+          "prvniSnimek": 927,
+          "posledniSnimek": 675
+        },
+        {
+          "od": 38.4,
+          "do": 30.9,
+          "soubor": "plynule/landscape/s1152-0927-b5815c40af3a531f.mp4",
+          "bajty": 1303279,
+          "pocet": 226,
+          "sha256": "b5815c40af3a531f5a7158c53a7b82e0b20d90129b8fc63bb021b702ad16ca8d",
+          "trvani": 3.7666666666666666,
+          "prvniSnimek": 1152,
+          "posledniSnimek": 927
+        }
+      ],
+      "endpoints": [
+        {
+          "cas": 0,
+          "soubor": "film-sceny/landscape/e0000-8dcfaa50b02a4731.webp",
+          "bajty": 6844,
+          "sha256": "8dcfaa50b02a473153b928b26605968bc62f6e2aa338148a295d5485f96655d2",
+          "snimek": 0
+        },
+        {
+          "cas": 2.9,
+          "soubor": "film-sceny/landscape/e0087-b6e2d86e47c4228e.webp",
+          "bajty": 107048,
+          "sha256": "b6e2d86e47c4228eda0ebae24da23698d32435a1538e4c65ea39363f0bd11bed",
+          "snimek": 87
+        },
+        {
+          "cas": 10.5,
+          "soubor": "film-sceny/landscape/e0315-9b33fb66ac901332.webp",
+          "bajty": 133572,
+          "sha256": "9b33fb66ac901332d735157967238554f2938887ae80eb25754eeb72f18c9e6f",
+          "snimek": 315
+        },
+        {
+          "cas": 16.7,
+          "soubor": "film-sceny/landscape/e0501-a26de7655dc750b6.webp",
+          "bajty": 252128,
+          "sha256": "a26de7655dc750b62896da4f57c483b92799809eabaa00b0057af4dfd08f05c5",
+          "snimek": 501
+        },
+        {
+          "cas": 22.5,
+          "soubor": "film-sceny/landscape/e0675-ea26fc27c7b680f0.webp",
+          "bajty": 157570,
+          "sha256": "ea26fc27c7b680f032f821496e1af49d5df41559b1cbeffa7b3ab73739bd5a63",
+          "snimek": 675
+        },
+        {
+          "cas": 30.9,
+          "soubor": "film-sceny/landscape/e0927-06f74689e96d8af4.webp",
+          "bajty": 114484,
+          "sha256": "06f74689e96d8af407e66626d910c2b3a6900592777446f1badd58736be9d0d8",
+          "snimek": 927
+        },
+        {
+          "cas": 38.4,
+          "soubor": "film-sceny/landscape/e1152-b3314212393da06f.webp",
+          "bajty": 27368,
+          "sha256": "b3314212393da06f503a4a479318f54d54492a8cc5c04166a7d480ee62836559",
+          "snimek": 1152
+        }
+      ],
+      "bajty": 13214985
+    }
+  }
+}
